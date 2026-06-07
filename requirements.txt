@@ -1,0 +1,29 @@
+# Newsletter Agent — Requirements
+# Install: uv pip install -r requirements.txt
+
+# Core LangGraph stack
+langgraph
+
+# LLM via OpenRouter (OpenAI-compatible endpoint)
+openai
+
+# Search tools (all free, no API key needed)
+ddgs
+feedparser
+
+# Web scraping
+httpx
+beautifulsoup4
+lxml
+
+# Frontend
+gradio
+
+# Config / env
+python-dotenv
+
+# Logging
+colorlog
+
+# Scheduler (for scheduler.py weekly autonomous runs)
+schedule
